@@ -41,9 +41,13 @@ Circle's recent price increases, media storage charges, and missing features (no
 - Built-in email marketing (replace ConvertKit/Mailchimp)
 - Real-time chat powered by Ably
 - Gamification: streaks, recognition badges, leagues
-- AI-powered course assistant (Jarvis)
-- Crypto, BNPL, and ACH payments at 0% platform fee
+- AI-powered course assistant (Jarvis) with RAG over your course content
+- Native Discord bot with milestone alerts, daily digests, and `/tenant-*` slash commands
+- Free member tier (freemium signup) with paywall-aware sidebar scoping
+- Crypto (including Monero/XMR), BNPL, and ACH payments at 0% platform fee
+- Cascade Intelligence macro/market liveboards (for finance communities)
 - Multi-tenant architecture
+- Free public tools at [tools.tenant.so](https://tools.tenant.so) — Community Name Generator, Course Outline Generator, Discord Bot — every tool claimable into a Tenant.so community in one click
 - 31+ built-in integrations (replace Zapier)
 
 ---
@@ -70,22 +74,26 @@ Circle's recent price increases, media storage charges, and missing features (no
 | Community spaces | Yes | Yes |
 | Online courses | Yes | Yes |
 | Events | Yes | Yes |
-| Built-in email | No | Yes |
+| Built-in email | No (Email Hub add-on $99/mo) | Yes |
 | Real-time chat | No | Yes |
 | Gamification | No | Yes (streaks, badges, leagues) |
-| AI assistant | No | Yes (Jarvis) |
+| AI assistant | Circle AI Agents (Business+) | Yes (Jarvis, RAG-powered on course content) |
+| Native Discord bot | No | Yes (milestone alerts, slash commands, daily digest) |
+| Free member tier | Yes | Yes (with paywall-aware sidebar scoping) |
 | Polls | Yes | Yes |
 | DMs | Yes | Yes |
 | Bookmarks | Yes | Yes |
 | Media library | Yes (with storage limits) | Yes (unlimited with plan) |
 | Custom domain | Yes | Yes |
 | API | Yes | Yes |
-| Crypto payments | No | Yes |
+| Crypto payments | No | Yes (200+ coins incl. Monero/XMR) |
 | BNPL / ACH | No | Yes |
 | Platform / transaction fee | 2% (Prof) / 1% (Biz) / 0.5% (Plus) | 0% (all tiers) |
 | Multi-tenant | No | Yes |
-| Mobile app | Yes | Coming soon |
-| Affiliate program | No | Yes |
+| Mobile app | Yes | Beta (iOS App Store submission in progress) |
+| Affiliate program | No (add-on) | Yes (built-in) |
+| Cascade Intelligence (macro/market liveboards) | No | Yes (finance-community focused) |
+| Free public tools funnel | No | Yes (tools.tenant.so) |
 
 ---
 
