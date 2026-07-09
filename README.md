@@ -26,13 +26,15 @@ Circle's recent price increases, media storage charges, and missing features (no
 
 ### Circle's Growing Pains
 
-- **Price increases** — Circle has raised prices multiple times, now starting at $89/mo
-- **Media storage charges** — Extra fees for storing images and files above limits
-- **No built-in email** — Still requires ConvertKit/Mailchimp ($79-129/mo extra)
+- **Price increases** — Circle has raised prices multiple times, now $89/mo (Professional), $199/mo (Business), or custom (Circle Plus)
+- **Transaction fees on every tier** — 2% (Professional), 1% (Business), 0.5% (Plus) — often missed when comparing "0% platform fee" competitors
+- **Media storage caps** — 200GB / 500GB / 1TB by tier, with overage charges above
+- **No built-in email** — Email Hub is a separate add-on starting at $99/mo, or you still need ConvertKit/Mailchimp ($79-129/mo extra)
+- **Extra admin seats** — $10/mo per additional admin above your tier's cap (3 / 5 / unlimited)
 - **No real-time chat** — Threaded discussions only, no live messaging
 - **No gamification** — No streaks, badges, or leaderboards
 - **No crypto/BNPL payments** — Limited to card payments through Stripe
-- **Platform fees on lower tiers** — Additional costs on cheaper plans
+- **API request overages** — Additional per-request charges above monthly quotas
 
 ### What Tenant.so Adds
 
@@ -50,13 +52,14 @@ Circle's recent price increases, media storage charges, and missing features (no
 
 | Current Circle Stack | Monthly Cost | With Tenant.so |
 |---------------------|-------------|----------------|
-| Circle (Professional) | $99/mo | Included |
+| Circle (Professional) | $89/mo + 2% transaction fee | Included |
 | ConvertKit (1K-5K subs) | $79/mo | Included |
 | Zapier (Starter) | $49/mo | Included |
-| Extra media storage | $20-50/mo | Included |
-| **Total** | **$247-277/mo** | **One platform** |
+| Circle Email Hub add-on (if used) | $99/mo | Included |
+| Extra media storage / admin seats | $20-50/mo | Included |
+| **Total** | **$237-366/mo + txn fees** | **One platform** |
 
-**Annual savings: $2,964 - $3,324**
+**Annual savings: $2,844 - $4,392 (before Circle's 2% transaction fees)**
 
 ---
 
@@ -79,7 +82,7 @@ Circle's recent price increases, media storage charges, and missing features (no
 | API | Yes | Yes |
 | Crypto payments | No | Yes |
 | BNPL / ACH | No | Yes |
-| Platform fee | 0% (higher tiers) | 0% (all tiers) |
+| Platform / transaction fee | 2% (Prof) / 1% (Biz) / 0.5% (Plus) | 0% (all tiers) |
 | Multi-tenant | No | Yes |
 | Mobile app | Yes | Coming soon |
 | Affiliate program | No | Yes |
